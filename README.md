@@ -2,9 +2,10 @@
 
 Ein Rennspiel für den Browser: Du zeichnest deine Linie mit dem Finger auf die Strecke, und dein Auto fährt sie dann ab. Gefahren wird gegen die KI, gegen die Uhr oder gegen Freunde.
 
-- 20 Strecken, davon 5 mit Brücken-Kreuzungen
-- Spielmodi: Einzelrennen, Meisterschaft (4 Cups mit Gold, Silber und Bronze), Zeitrennen, Multiplayer auf einem Gerät
-- 3D-Grafik mit Wetter, Boost-Feldern und Öl
+- 20 Strecken, davon 2 mit Brücken-Kreuzungen
+- Spielmodi: Einzelrennen, Meisterschaft (4 Cups mit Gold, Silber und Bronze), Zeitrennen, Manuell fahren (gegen KI oder Uhr), Multiplayer auf einem Gerät mit 1, 2 oder 3 Runden
+- Im Modus „Manuell fahren“ gibst du rechts Gas und bremst links (am Computer Pfeiltasten); gelenkt wird entlang deiner Linie
+- 3D-Grafik mit Wetter, Boost-Feldern und Öl (im Zeitrennen ohne Boost und Öl)
 - Läuft im Querformat auf Handy, Tablet und Computer. Lässt sich wie eine App installieren und funktioniert danach auch offline.
 
 ## Spielen
